@@ -9,6 +9,10 @@
 
 
 
+
+
+
+
 > *45-day coding challenge organized by USC KIIT — a consistency-driven journey across Data Structures, Algorithms, and Competitive Programming.*
 
 ![Challenge](https://img.shields.io/badge/Challenge-CodeSprint%203.0-1D9E75?style=flat-square)
